@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eye-Blink Communication System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <div class="container">
+    <h1>Eye-Blink Communication System</h1>
+    <p class="tagline">Empowering communication through vision</p>
+
+    <div class="button-group">
+      <a href="calibration.html" class="btn blue">Start Calibration</a>
+      <a href="communication.html" class="btn green">Start Communication</a>
+      <a href="#" class="btn gray" onclick="showInstructions()">View Instructions</a>
+    </div>
+
+    <div id="instructions" class="popup hidden">
+      <h2>Instructions</h2>
+      <ul>
+        <li>Blink once to select</li>
+        <li>Blink twice to confirm</li>
+        <li>Follow the calibration points carefully</li>
+      </ul>
+      <button class="btn close-btn" onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
